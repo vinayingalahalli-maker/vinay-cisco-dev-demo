@@ -1,0 +1,234 @@
+{
+  "entityId": "e87a473C2a5Db9CB5e4a25DF",
+  "entityType": "collections",
+  "buildId": 126215,
+  "createdAt": "2026-12-02T10:35:11.082Z",
+  "downloads": [
+    {
+      "language": "typescript",
+      "status": "success",
+      "createdAt": "2026-12-02T10:35:11.091Z",
+      "link": "https://us-prod-sdk-gen-api-code-gen-uploads.s3.us-east-1.amazonaws.com/27deec19-1b8e-454f-87bd-a38f59116c0a/vehicle-service-collection-sdk-typescript-1.0.0.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LJBU7DI4EDFF4%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T103522Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIL%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJGMEQCICUDJE43foDEZrGXvAp9vFhSlYpXlfNT0rknpxYxhoexAiBvXUEEXattQPzpizVx9IyyvbOlAvaii3p0RGwQdSyb3CqTBQhKEAAaDDYzNzQyMzY1MjE1OCIM0nJi9O11VK6%2BXdM0KvAENj9q9xDCe51e320eDQgNlG0mQBqIqJdPKTt7k3so2ysGmjowwDQq9NTKQneZSzsIKV02NVxkItleD1QH3zPMDYSiIvYPCzf4MTh5WxJrniUNw1kd15Xt9%2BvLrA9AYGgrVJdjs9%2BISyuaWi%2BDgkPNUz6vTVvAnrccOR3CBOHfPUyr9zUngVEZZ1FnwYEGNGB2DkYzphxLAhhyBkv5XUKoMcJU1yW8ZErMV8dbW1STkvTxP3bu%2FwfzpZO511TcRhym1e7yzOCTSTV8EJ1%2BT8RR4sDWqQJhD9p7yF1CQjADijv4QPuk4VjCDgnPtxEWqrkF4t%2FCdjf5BIVvZgsU1VAqCjiOTM8NywQoftqjMAhhNFqqtNB8M%2BKouqP923arxRlvOY2DqaonOVwPfKQVPhLfOu0KlD21YXFDNobD4KsIuxZMDq002MnWiTodtJCkyaRK8ghLfousg5%2F9laiCJGWdvu%2Bews4D%2BSAe7WvWMoKnkIs56F69ibVfiSLmpuH%2BQSY2iYHB67ZoyUKxcyQSRhU15QI919QHQzoGa9LH7H25ZqGPPVZb%2BUdNTBLfX%2F%2FFHKD5vijirNI8ODm4y9xPx4n8NkUhCoihyFyFfV9DqI5alZGJIX%2B9JJmZCYJLHJWgde5WhG4rah4WjGd9aidC4ZNZErS06jzK%2B%2BN02CX0ZYZ74GXOAma5IFqJaUNw3TZolNL6KZyvV6wE%2BOcbX0exU6kK1xpQhBP0DGQfyM214qWfxmvQyTWOWfpX9HMN3myBGYp5b98wFIkOlqDnbMLfsTZhxGkT9CAUu7no9%2BFWmzR9ZfmNtvr5a27cThD%2BixxL%2FnofMLfUv9gGOpoBb1eUnW2Y2DgOce6erR54ovdyPFNNxOHqiEbO8nShhZJrVVbbgB0jFx41iKWvYWmv7dAwMYrF32m3nJgcJoqhkvL%2FPratHx5U%2FfgYvLyOlz%2BvVJ%2FDXwe061DJq63Mtc4VCjkYq0QHasBrfiV5VU0RaMdYopcIyUDaE6BwspK%2BGGHsbjegWwPtkC9IIxvdNjmNG0YLK6CuCcajFw%3D%3D&X-Amz-Signature=26d18b1a546134ff1d042d682ce2dd5cf8366b551bb9b0db16b4b23becf7ed0a&X-Amz-SignedHeaders=host&x-id=GetObject",
+      "contentHash": "fcc310a3307012737845fdcbc9ed89b78007ed0c90f8bc9e77730bda54518541",
+      "logs": [
+        {
+          "message": "Request \"Create a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Create a vehicle",
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Request \"Retrieve a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Retrieve a vehicle",
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Request \"Update a collection\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Update a collection",
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Request \"Delete a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Delete a vehicle",
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Request \"Get all vehicles\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Get all vehicles",
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Mapped API: 1 service, 5 operations, 1 model, 1 auth scheme.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Mapped models: 1.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Mapped services: 1 service, 5 operations.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Authentication schemes: 1.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Generating TypeScript SDK.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        },
+        {
+          "message": "Rendered 50 pre-delivery SDK files.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:16.760Z"
+        }
+      ]
+    },
+    {
+      "language": "python",
+      "status": "success",
+      "createdAt": "2026-12-02T10:35:11.092Z",
+      "link": "https://us-prod-sdk-gen-api-code-gen-uploads.s3.us-east-1.amazonaws.com/a25acbcb-bb10-4127-93da-08ebb0c6bc13/vehicle-service-collection-sdk-python-1.0.0.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LJBU7DI4EDFF4%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T103522Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIL%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJGMEQCICUDJE43foDEZrGXvAp9vFhSlYpXlfNT0rknpxYxhoexAiBvXUEEXattQPzpizVx9IyyvbOlAvaii3p0RGwQdSyb3CqTBQhKEAAaDDYzNzQyMzY1MjE1OCIM0nJi9O11VK6%2BXdM0KvAENj9q9xDCe51e320eDQgNlG0mQBqIqJdPKTt7k3so2ysGmjowwDQq9NTKQneZSzsIKV02NVxkItleD1QH3zPMDYSiIvYPCzf4MTh5WxJrniUNw1kd15Xt9%2BvLrA9AYGgrVJdjs9%2BISyuaWi%2BDgkPNUz6vTVvAnrccOR3CBOHfPUyr9zUngVEZZ1FnwYEGNGB2DkYzphxLAhhyBkv5XUKoMcJU1yW8ZErMV8dbW1STkvTxP3bu%2FwfzpZO511TcRhym1e7yzOCTSTV8EJ1%2BT8RR4sDWqQJhD9p7yF1CQjADijv4QPuk4VjCDgnPtxEWqrkF4t%2FCdjf5BIVvZgsU1VAqCjiOTM8NywQoftqjMAhhNFqqtNB8M%2BKouqP923arxRlvOY2DqaonOVwPfKQVPhLfOu0KlD21YXFDNobD4KsIuxZMDq002MnWiTodtJCkyaRK8ghLfousg5%2F9laiCJGWdvu%2Bews4D%2BSAe7WvWMoKnkIs56F69ibVfiSLmpuH%2BQSY2iYHB67ZoyUKxcyQSRhU15QI919QHQzoGa9LH7H25ZqGPPVZb%2BUdNTBLfX%2F%2FFHKD5vijirNI8ODm4y9xPx4n8NkUhCoihyFyFfV9DqI5alZGJIX%2B9JJmZCYJLHJWgde5WhG4rah4WjGd9aidC4ZNZErS06jzK%2B%2BN02CX0ZYZ74GXOAma5IFqJaUNw3TZolNL6KZyvV6wE%2BOcbX0exU6kK1xpQhBP0DGQfyM214qWfxmvQyTWOWfpX9HMN3myBGYp5b98wFIkOlqDnbMLfsTZhxGkT9CAUu7no9%2BFWmzR9ZfmNtvr5a27cThD%2BixxL%2FnofMLfUv9gGOpoBb1eUnW2Y2DgOce6erR54ovdyPFNNxOHqiEbO8nShhZJrVVbbgB0jFx41iKWvYWmv7dAwMYrF32m3nJgcJoqhkvL%2FPratHx5U%2FfgYvLyOlz%2BvVJ%2FDXwe061DJq63Mtc4VCjkYq0QHasBrfiV5VU0RaMdYopcIyUDaE6BwspK%2BGGHsbjegWwPtkC9IIxvdNjmNG0YLK6CuCcajFw%3D%3D&X-Amz-Signature=71f8dc496ec2c95163a90eadb0935b048cb055e9e968f465c03d84c5896e2a01&X-Amz-SignedHeaders=host&x-id=GetObject",
+      "contentHash": "21eadc5da065b7f831e2e6a2276e98fe06cce07fa7852ef269438726727d05c3",
+      "logs": [
+        {
+          "message": "Request \"Create a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Create a vehicle",
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Request \"Retrieve a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Retrieve a vehicle",
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Request \"Update a collection\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Update a collection",
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Request \"Delete a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Delete a vehicle",
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Request \"Get all vehicles\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Get all vehicles",
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Mapped API: 1 service, 5 operations, 1 model, 1 auth scheme.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Mapped models: 1.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Mapped services: 1 service, 5 operations.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Authentication schemes: 1.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Generating Python SDK.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        },
+        {
+          "message": "Rendered 60 pre-delivery SDK files.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:15.996Z"
+        }
+      ]
+    },
+    {
+      "language": "java",
+      "status": "success",
+      "createdAt": "2026-12-02T10:35:11.092Z",
+      "link": "https://us-prod-sdk-gen-api-code-gen-uploads.s3.us-east-1.amazonaws.com/dd7a2a6a-018b-4880-9756-6765ea5aa441/vehicle-service-collection-sdk-java-1.0.0.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LJBU7DI4EDFF4%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T103522Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIL%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJGMEQCICUDJE43foDEZrGXvAp9vFhSlYpXlfNT0rknpxYxhoexAiBvXUEEXattQPzpizVx9IyyvbOlAvaii3p0RGwQdSyb3CqTBQhKEAAaDDYzNzQyMzY1MjE1OCIM0nJi9O11VK6%2BXdM0KvAENj9q9xDCe51e320eDQgNlG0mQBqIqJdPKTt7k3so2ysGmjowwDQq9NTKQneZSzsIKV02NVxkItleD1QH3zPMDYSiIvYPCzf4MTh5WxJrniUNw1kd15Xt9%2BvLrA9AYGgrVJdjs9%2BISyuaWi%2BDgkPNUz6vTVvAnrccOR3CBOHfPUyr9zUngVEZZ1FnwYEGNGB2DkYzphxLAhhyBkv5XUKoMcJU1yW8ZErMV8dbW1STkvTxP3bu%2FwfzpZO511TcRhym1e7yzOCTSTV8EJ1%2BT8RR4sDWqQJhD9p7yF1CQjADijv4QPuk4VjCDgnPtxEWqrkF4t%2FCdjf5BIVvZgsU1VAqCjiOTM8NywQoftqjMAhhNFqqtNB8M%2BKouqP923arxRlvOY2DqaonOVwPfKQVPhLfOu0KlD21YXFDNobD4KsIuxZMDq002MnWiTodtJCkyaRK8ghLfousg5%2F9laiCJGWdvu%2Bews4D%2BSAe7WvWMoKnkIs56F69ibVfiSLmpuH%2BQSY2iYHB67ZoyUKxcyQSRhU15QI919QHQzoGa9LH7H25ZqGPPVZb%2BUdNTBLfX%2F%2FFHKD5vijirNI8ODm4y9xPx4n8NkUhCoihyFyFfV9DqI5alZGJIX%2B9JJmZCYJLHJWgde5WhG4rah4WjGd9aidC4ZNZErS06jzK%2B%2BN02CX0ZYZ74GXOAma5IFqJaUNw3TZolNL6KZyvV6wE%2BOcbX0exU6kK1xpQhBP0DGQfyM214qWfxmvQyTWOWfpX9HMN3myBGYp5b98wFIkOlqDnbMLfsTZhxGkT9CAUu7no9%2BFWmzR9ZfmNtvr5a27cThD%2BixxL%2FnofMLfUv9gGOpoBb1eUnW2Y2DgOce6erR54ovdyPFNNxOHqiEbO8nShhZJrVVbbgB0jFx41iKWvYWmv7dAwMYrF32m3nJgcJoqhkvL%2FPratHx5U%2FfgYvLyOlz%2BvVJ%2FDXwe061DJq63Mtc4VCjkYq0QHasBrfiV5VU0RaMdYopcIyUDaE6BwspK%2BGGHsbjegWwPtkC9IIxvdNjmNG0YLK6CuCcajFw%3D%3D&X-Amz-Signature=b308257bfedacc2c4175fedf2c2eb79e9d580fdf923ae3a15f51223c0c559a45&X-Amz-SignedHeaders=host&x-id=GetObject",
+      "contentHash": "cd1dfd3ab3d6d66bf7b0dd9676f7705b7df2e1b00ac35012238833f113f84fe8",
+      "logs": [
+        {
+          "message": "Request \"Create a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Create a vehicle",
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Request \"Retrieve a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Retrieve a vehicle",
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Request \"Update a collection\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Update a collection",
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Request \"Delete a vehicle\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Delete a vehicle",
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Request \"Get all vehicles\" is missing a description. Consider adding one for better SDK documentation.",
+          "severity": "INFO",
+          "path": "Get all vehicles",
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Mapped API: 1 service, 5 operations, 1 model, 1 auth scheme.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Mapped models: 1.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Mapped services: 1 service, 5 operations.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Authentication schemes: 1.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Generating Java SDK.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        },
+        {
+          "message": "Rendered 68 pre-delivery SDK files.",
+          "severity": "INFO",
+          "path": null,
+          "createdAt": "2026-12-02T10:35:18.828Z"
+        }
+      ]
+    }
+  ],
+  "sdkName": "vehicle-service-collection-sdk"
+}

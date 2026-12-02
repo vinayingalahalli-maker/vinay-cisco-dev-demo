@@ -1,0 +1,5 @@
+name: Vehicle Service Cloud Mock
+values:
+  - key: baseUrl
+    value: https://60b5846b-ad4c-4a10-8c50-951c7851ebc6.mock.pstmn.io
+color: 60
