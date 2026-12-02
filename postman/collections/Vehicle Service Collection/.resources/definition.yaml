@@ -1,0 +1,17 @@
+$kind: collection
+description: this is my description
+variables:
+  baseUrl: "{{baseUrl}}"
+scripts:
+  - type: http:afterResponse
+    code: |-
+      pm.test("Successfull Response", function () {
+          pm.expect(pm.response.code).to.be.oneOf([201,200,204]);
+      });
+    language: text/javascript
+auth:
+  - id: 3bc0829c-0da7-4a15-89f0-977a11708972
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key

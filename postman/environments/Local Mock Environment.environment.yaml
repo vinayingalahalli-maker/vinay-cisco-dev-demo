@@ -1,0 +1,4 @@
+name: Local Mock Environment
+values:
+  - key: baseUrl
+    value: http://localhost:9000

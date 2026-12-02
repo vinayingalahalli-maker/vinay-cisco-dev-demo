@@ -1,0 +1,4 @@
+$kind: collection
+description: this is my description
+variables:
+  baseUrl: "{{baseUrl}}"

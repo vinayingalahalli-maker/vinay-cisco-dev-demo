@@ -1,0 +1,14 @@
+id: 00000000-0000-0000-0000-000000000000
+version: 1
+name: Vehicle Service Mock
+protocol: http
+port: 9000
+autoRestartOnChange: true
+logging:
+  level: verbose
+  showBody: true
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
+    id: 01a23643-c3eb-757c-82ab-3e9f8eb6e700
